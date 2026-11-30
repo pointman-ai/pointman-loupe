@@ -4,7 +4,7 @@
 [extension]
 id = "loupe"
 name = "Loupe"
-version = "0.2.0"
+version = "0.2.1"
 node = ">=0.6,<1"
 publisher = "pointman-ai"
 summary = "A designer and UI/UX engineer with taste: designs screens from a brief, builds them, and reviews them."
